@@ -123,7 +123,7 @@ src/
 
 ## Live Deployment
 
-Live API URL: b8-a2-nine.vercel.app
+ b8-a2-nine.vercel.app
 
 ## GitHub repository:
 
