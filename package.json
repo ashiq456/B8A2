@@ -4,10 +4,10 @@
   "description": "",
   "main": "server.ts",
   "scripts": {
-  "start": "node dist/server.js",
-  "dev": "tsx watch ./src/server.ts",
-  "build": "tsup"
-},
+    "start": "node dist/server.js",
+    "dev": "tsx watch ./src/server.ts",
+    "build": "tsup"
+  },
   "keywords": [],
   "type": "module",
   "dependencies": {
