@@ -123,11 +123,12 @@ src/
 
 ## Live Deployment
 
-Live API URL: YOUR_DEPLOYED_API_URL
+Live API URL: b8-a2-nine.vercel.app
 
-## Video Explanation
+## GitHub repository:
 
-Video Link: YOUR_PUBLIC_VIDEO_LINK
+https://github.com/ashiq456/B8A2
+
 
 ## Author
 
